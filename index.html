@@ -49,6 +49,9 @@ section h2{font-size:clamp(26px,4.5vw,34px)}
 .card h3{font-size:19px;margin-bottom:4px}
 .card p{margin:0;color:var(--muted);font-size:16px}
 .about p{max-width:none}
+.about-grid{display:grid;grid-template-columns:260px 1fr;gap:40px;align-items:center}
+.portrait{width:100%;height:auto;border-radius:8px;border-bottom:4px solid var(--gold);display:block}
+@media (max-width:640px){.about-grid{grid-template-columns:1fr;gap:24px}.portrait{max-width:240px}}
 .sig{font-family:Georgia,serif;font-style:italic;font-size:22px;color:var(--navy);margin:18px 0 0}
 .sig small{display:block;font:14px Arial,sans-serif;font-style:normal;color:var(--muted)}
 .cta{background:var(--navy);color:#fff;text-align:center}
@@ -87,12 +90,15 @@ footer{padding:26px 0;font-size:14px;color:var(--muted);text-align:center}
 
 
 <section class="about">
-  <div class="wrap">
-    <div class="eyebrow">About</div>
-    <hr class="rule">
-    <h2>Hi, I'm Abdul.</h2>
-    <p style="margin-top:18px">I ran my first painting business when I was younger. After 15 years supporting other people's businesses in billing and finance, I came back to build something of my own, and to do it the way homeowners deserve: a clear price, no surprises, and someone who keeps you informed.</p>
-    <p class="sig">Abdul<small>Owner, Cousins Painting</small></p>
+  <div class="wrap about-grid">
+    <img class="portrait" src="abdul.jpg" alt="Abdul, owner of Cousins Painting" width="700" height="937">
+    <div>
+      <div class="eyebrow">About</div>
+      <hr class="rule">
+      <h2>Hi, I'm Abdul.</h2>
+      <p style="margin-top:18px">I ran my first painting business when I was younger. After 15 years supporting other people's businesses in billing and finance, I came back to build something of my own, and to do it the way homeowners deserve: a clear price, no surprises, and someone who keeps you informed.</p>
+      <p class="sig">Abdul<small>Owner, Cousins Painting</small></p>
+    </div>
   </div>
 </section>
 
